@@ -551,7 +551,7 @@ def main():
     pyb_g = read_pybdsf(gau_file) if gau_file else None
     pyb_s = read_pybdsf(srl_file) if srl_file else None
 
-    # global noise estimate (robust) used only when a reference catalogue has no local rms column
+    # global noise estimate :  used only when a reference catalogue has no local rms column
     with fits.open(a.fits) as hdul:
         d = np.squeeze(hdul[0].data).astype(float)
         d = d[np.isfinite(d)]
