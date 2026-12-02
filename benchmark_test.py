@@ -189,7 +189,7 @@ def read_pybdsf(path):
     with open(path, 'r') as f:
         header_row = 0
         for i, line in enumerate(f):
-            if "Total_flux" in line:             # the real column-header line (comment lines never contain it)
+            if "Total_flux" in line:             
                 header_row = i
                 break
     df = pd.read_csv(path, skiprows=header_row, skipinitialspace=True)
