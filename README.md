@@ -14,6 +14,8 @@ References:
 3.  **Schwarz, G. (1978).** "Estimating the dimension of a model." *The Annals of Statistics*.
 4. **Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, F., Perrot, M., & Duchesnay, É. (2011).** Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825–2830.
 5. **Bradley, L., et al. (2025).** photutils: v2.3.0. Zenodo. https://doi.org/10.5281/zenodo.14856001
+6. **Magliocchetti, M., Maddox, S. J., Lahav, O., & Wall, J. V. (1998).** Variance and skewness in the FIRST survey. *Monthly Notices of the Royal Astronomical Society, 300*, 257–268. https://arxiv.org/abs/astro-ph/9802269 †
+
 
 Acknowledgements:
 
